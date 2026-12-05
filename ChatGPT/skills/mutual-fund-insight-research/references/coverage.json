@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "source_as_of": "2026-11-18",
-  "total_issues": 8,
-  "total_pdf_pages": 1126,
-  "total_covered_pages": 1126,
+  "source_as_of": "2026-12-05",
+  "total_issues": 9,
+  "total_pdf_pages": 1282,
+  "total_covered_pages": 1282,
   "issues": [
     {
       "id": "2026-04",
@@ -52,6 +52,12 @@
       "pdf_pages": 226,
       "covered_pages": 226,
       "notes_revision_sha256": "0471b9737cb771715215c7baeec91ca93c2b7b197d5866e3ff0a79b93cf8d7f8"
+    },
+    {
+      "id": "2026-12",
+      "pdf_pages": 156,
+      "covered_pages": 156,
+      "notes_revision_sha256": "600b77e37a724476ecd546939b2e80b9bc3f877772aeb004b51a445033bbcfe8"
     }
   ],
   "source_revisions_sha256": {
@@ -61,11 +67,11 @@
     "agents/openai.yaml": "03993abea436057c4930299e073c130e325afb182b356cc4da855f90bbd8d910",
     "references/intake.md": "dad8886948ecd27192366ea50ad50410849adaa3a5ff8f4a70695e794d928806",
     "references/project-workflow.md": "31e1dd1c09d97f781b3d27b5ec1efa3b5081196e20951e6cebf70ee2981b941a",
-    "references/research-principles.md": "219a238a98b3e3494f3edf267cf2b82839320ba25ffe27a3031d97cd1afdbdae"
+    "references/research-principles.md": "2f45032f28ff1c1933dd89bd8b7fd61bade2574b24fdc85c3b621fc3e0bdb126"
   },
   "research_revisions_sha256": {
-    "INDEX.md": "ca08d2e20a007e65736f5b6bc95d9f0c7f66c1ca42e7d5ddd6f295adcd7d6700",
-    "KNOWLEDGE.md": "55a018a3c0debcc3c5100077bcd1cc0dd2e46054b31c7a183b595b112a980983",
+    "INDEX.md": "ce6051460e5af0d3bf18ed88d043e1bc64ed14c2a8264c04aea8eb67b79111d5",
+    "KNOWLEDGE.md": "ee182d505a46ddcd2de23795f1167e33ede04a09eb7c5059ed5227e44ca434d7",
     "scripts/build-manifest.mjs": "b727bc308c123a0154300ae2673366e6e977b3efffb2fed46f57f81592793f6e",
     "scripts/check-archive.mjs": "ff00dec1502ef20da1c0592858bcce9c0e8c7a72424c067c15770c5d8a5683de",
     "scripts/scan-new-issues.mjs": "9d9e63ad6e8319cc89cfb88c71991c9502db4c56784fd02cba8b1b8518a2528c"
