@@ -24,7 +24,7 @@ The research directory contains manifest.json, INDEX.md and corpus/YYYY-MM.md. M
 
 ## Maintained coverage
 
-The originating study covers **8 issues and 588 PDF pages**, through **2026-11**, reviewed on **2026-11-17**. The [coverage record](references/coverage.json) tracks reviewed issue identities, page counts and note fingerprints. Actual coverage in your installation depends on the local files available.
+The originating study covers **9 issues and 652 PDF pages**, through **2026-12**, reviewed on **2026-12-05**. The [coverage record](references/coverage.json) tracks reviewed issue identities, page counts and note fingerprints. Actual coverage in your installation depends on the local files available.
 
 The public package contains the reusable workflow, checker and coverage metadata. Keep your magazine copies and detailed research notes in your own archive.
 

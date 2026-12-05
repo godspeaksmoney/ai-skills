@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-11-17",
+  "reviewed_on": "2026-12-05",
   "issues": [
     {
       "id": "2026-04",
@@ -40,6 +40,11 @@
       "id": "2026-11",
       "pdf_pages": 66,
       "notes_sha256": "c9ce89e61170817509d4c282363ecc2a220b5df8014aa4012d40eddc35afb423"
+    },
+    {
+      "id": "2026-12",
+      "pdf_pages": 64,
+      "notes_sha256": "5bc997999b5440fa55befe7eeb03a3da4fd7d963763a2cee0263fae68bf47c72"
     }
   ]
 }
